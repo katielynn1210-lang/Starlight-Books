@@ -1,0 +1,20 @@
+@charset "utf-8";
+/* CSS Document */
+.page-header {
+	background: #AFA2D8;
+	padding: 40px;
+	text-align: center;
+}
+
+.contact-form {
+	background: white;
+	padding: 20px;
+	border-radius: 12px;
+	box-shadow: 0 0 10px #ccc;
+}
+
+.contact-form label, .contact-form button {
+	display: flex;
+	flex-direction: column;
+	margin-top: 15px;
+}

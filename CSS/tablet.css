@@ -1,0 +1,55 @@
+@charset "utf-8";
+/* CSS Document */
+/* Home */
+.hero {
+	text-align: center;
+}
+
+/* Features */
+.features {
+	display: flex;
+	gap: 20px;
+
+}
+
+.feature-card {
+	background: white;
+	padding: 20px;
+	border-radius: 12px;
+	box-shadow: 0 0 10px #ccc;
+}
+
+/* Products */
+.carousel-window {
+	display: none;
+}
+
+.product-card img {
+	right: 60px;
+}
+
+/* Product Grid */
+.product-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1);
+	gap: 20px;
+	padding: 30px;
+}
+
+.product-card {
+	background: white;
+	padding: 20px;
+	border-radius: 12px;
+	box-shadow: 0 0 10px  #ccc;
+}
+
+.price {
+	color: #3C2A7A;
+	font-weight: bold;
+}
+
+/*  Contact */
+
+.contact-grid {
+	grid-template-columns: 1;
+}

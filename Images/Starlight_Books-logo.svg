@@ -1,0 +1,6 @@
+<!--Scalable Vector Graphic-->
+<svg width="22o" height="60" viewBox="0 0 245 80" xmlns="http://www.w3.org/2000/svg">
+  <rect width="220" height="60" fill="#3C2A7A" rx="8"/>
+  <text x="50" y="38" font-family="Georgia, serif" font-size="28" fill="#E3B341">Starlight Books</text>
+  <polygon points="25,10 30,25 45,25 33,35 38,50 25,40 12,50 17,35 5,25 20,25" fill="#E3B341"/>
+</svg>

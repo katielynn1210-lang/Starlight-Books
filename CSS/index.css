@@ -1,0 +1,23 @@
+@charset "utf-8";
+/* CSS Document */
+.hero {
+	background: #AFA2D8;
+	flex-grow: 1;
+}
+
+.features {
+	display: flex;
+	flex-grow: 1;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	height: auto;
+}
+
+ h2 {
+	margin-top: 40px;
+	text-align: center;
+	color: #3C2A7A;
+}
+
+
